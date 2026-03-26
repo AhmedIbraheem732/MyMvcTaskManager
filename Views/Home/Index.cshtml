@@ -1,0 +1,14 @@
+﻿@model MyMvcTaskManager.Models.TaskModel
+
+@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="text-center">
+    <h1 class="display-4">تفاصيل المهمة</h1>
+    <hr />
+    <h3>عنوان المهمة: @Model.Title</h3>
+
+    <p>حالة الإنجاز: @(Model.IsCompleted ? "تمت بنجاح" : "قيد التنفيذ")</p>
+    <p>رقم التعريف: @Model.Id</p>
+</div>

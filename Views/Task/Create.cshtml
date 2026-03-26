@@ -1,0 +1,14 @@
+﻿@model MyMvcTaskManager.Models.TaskModel
+
+<h2>إضافة مهمة جديدة</h2>
+
+<form asp-action="Create" method="post">
+    <div class="form-group">
+        <label>عنوان المهمة</label>
+        <input asp-for="Title" class="form-control" />
+    </div>
+    <br />
+    <button type="submit" class="btn btn-primary">حفظ المهمة</button>
+</form>
+
+<a asp-action="Index">العودة للقائمة</a>
